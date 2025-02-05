@@ -14,7 +14,7 @@ Para utilizar o boilerplate, siga os passos abaixo para configurar o ambiente de
 
 1. Clonar o repositório
 ```
-git clone https://github.com/{REPOSITORIO_DO_BOILERPLATE}
+git clone https://github.com/feira-de-jogos
 ``` 
 2. Instalar dependências
 
