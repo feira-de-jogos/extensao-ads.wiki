@@ -2,12 +2,13 @@
 
 ## Oque é e como usamos?
 
-O conceito de boilerplate, na programação, se refere a trechos de códigos que são incluídas em projetos sem necessidade de grandes mudanças. No nosso projeto, ele será basicamente um esqueleto para o código do jogo, com estruturas necessárias para a execução do mesmo.  
+O conceito de _boilerplate_ na programação refere-se a trechos de código padrão ou estruturais que são reutilizados em múltiplos projetos, sem necessidade de muitas modificações. No nosso projeto, o _boilerplate_ funciona como um esqueleto inicial para o desenvolvimento do jogo, fornecendo a estrutura básica necessária para seu funcionamento, como organização de arquivos, inicialização do ambiente e configurações de dependências.
 
+Este esqueleto vai permitir que você se concentre mais no desenvolvimento das funcionalidades específicas do jogo, sem perder tempo com configurações e tarefas repetitivas de setup.
 
 ## Como usar ele?
 
-Vamos começar pela importação da estrutura e instalações iniciais. Digite os seguintes códigos em um terminal:
+Para utilizar o boilerplate, siga os passos abaixo para configurar o ambiente de desenvolvimento. Digite os seguintes códigos em um terminal:
 
 <br>
 
@@ -15,7 +16,7 @@ Vamos começar pela importação da estrutura e instalações iniciais. Digite o
 ```
 git clone https://github.com/{REPOSITORIO_DO_BOILERPLATE}
 ``` 
-2. Instalar os pacotes necessários
+2. Instalar dependências
 
 ```
 npm install
@@ -26,18 +27,76 @@ npm install
 Agora, vamos explicar oque cada parte do esqueleto significa para o seu jogo.
 
 
-### Pasta assets
+### Estrutura do projeto
 
-Aqui ficam as texturas, modelos, todo o conteúdo visual do projeto. Exemplos de arquivos que estariam aqui: 
-    <ul>
-    <li> fundo.png
-    <li> personagemX.png
-    <li> chão.png
-    <li> plataforma.png
-    <li> inimigoY.png
-    <ul>
-<br>
-A utilização da pasta assets é importante por conta da organização de todos os arquivos gráficos, deixando-os no mesmo lugar e facilitando sua reutilização.
+A seguir, vamos explicar a função de cada pasta e arquivo dentro do _boilerplate_ para compreenda melhor a organização do código e onde colocar os recursos.
 
-### Pasta js
+#### Pasta `assets`
 
+Esta pasta é dedicada ao conteúdo visual do jogo. Aqui devem ficar todas as texturas, modelos, e recursos gráficos utilizados no jogo. A organização é fundamental para manter o projeto limpo e facilitar a reutilização dos arquivos.
+
+Exemplos de arquivos que você pode encontrar ou colocar nesta pasta:
+- `fundo.png` (imagem de fundo do jogo)
+- `personagemX.png` (sprite do personagem X)
+- `chão.png` (imagem de fundo para o chão)
+- `plataforma.png` (imagem da plataforma do jogo)
+- `inimigoY.png` (imagem do inimigo Y)
+
+Manter os arquivos gráficos organizados na pasta `assets` ajuda a evitar confusão e facilita a manutenção e atualização dos recursos ao longo do desenvolvimento.
+
+#### Pasta `js`
+
+A pasta `js` contém o código JavaScript principal do projeto. É aqui onde você irá colocar a maior parte da lógica do seu jogo, incluindo o controle de personagens, movimentos, interações e outros comportamentos do jogo. A estrutura dessa pasta é fundamental para manter o código limpo e modular, permitindo fácil reutilização de funções e componentes.
+
+### Arquivos principais
+
+#### `index.html`
+
+Este é o arquivo HTML principal que serve como o ponto de entrada para o seu jogo. Ele contém a estrutura básica da página e faz a inclusão dos arquivos necessários para o funcionamento do jogo, como bibliotecas externas, folhas de estilo e scripts.
+
+O que você encontrará no `index.html`:
+
+1. **Carregamento do Phaser**  
+   O Phaser é uma das principais bibliotecas utilizadas para o desenvolvimento do jogo. Ele é carregado diretamente de um CDN (Content Delivery Network) no seguinte trecho:
+   ```
+   <script src="//cdn.jsdelivr.net/npm/phaser@3.11.0/dist/phaser.js"></script>
+   ```
+
+2. **Inclusão de Arquivo CSS**  
+   A folha de estilo (`style.css`) é linkada, o que permite personalizar a aparência do jogo. A configuração inicial é simples, definindo apenas a margem do corpo da página:
+   ```
+   <link rel="stylesheet" type="text/css" href="./style.css">
+   ```
+
+3. **Inclusão de Scripts**  
+   O arquivo `socket.io.js` é carregado para possibilitar a comunicação em tempo real, caso o jogo tenha funcionalidades de multiplayer ou interações entre servidores e clientes.
+   ```
+   <script type="text/javascript" src="./socket.io/socket.io.js"></script>
+   ```
+
+4. **Início do Jogo**  
+   O script principal que inicializa o jogo é o `index2.js`, que deve conter a lógica de inicialização do Phaser e as cenas do jogo:
+  ```
+   <script type="module" src="./js/index2.js"></script>
+   ```
+
+5. **Comentários e Scripts adicionais**  
+   Existem comentários no código para scripts adicionais e cenas do jogo, como exemplo de uma cena de abertura e a configuração geral, que podem ser ativados posteriormente, caso necessário.
+
+Esse arquivo é o ponto central para o carregamento e execução do jogo, e serve como "interface" entre o código e o navegador.
+
+---
+
+#### `style.css`
+
+Este arquivo é responsável pelo estilo visual do jogo, permitindo que você defina a aparência da página HTML e da interface do jogo. Embora, no exemplo atual, o arquivo esteja bem simples, ele já contém uma regra que remove a margem padrão do corpo da página:
+
+```
+body {
+    margin: 0;
+}
+```
+
+Esse estilo básico garante que a área do jogo ocupe toda a tela sem bordas adicionais. À medida que o jogo se desenvolve, você pode adicionar mais regras CSS, como por exemplo, estilização de elementos da interface, personalização do fundo da página, ou até animações visuais para melhorar a experiência do jogador.
+
+No futuro, você poderá expandir esse arquivo com novos estilos à medida que o design do jogo for sendo aprimorado.
