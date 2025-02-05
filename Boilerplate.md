@@ -44,11 +44,14 @@ Exemplos de arquivos que você pode encontrar ou colocar nesta pasta:
 
 Manter os arquivos gráficos organizados na pasta `assets` ajuda a evitar confusão e facilita a manutenção e atualização dos recursos ao longo do desenvolvimento.
 
+--- 
+
 #### Pasta `js`
 
 A pasta `js` contém o código JavaScript principal do projeto. É aqui onde você irá colocar a maior parte da lógica do seu jogo, incluindo o controle de personagens, movimentos, interações e outros comportamentos do jogo. A estrutura dessa pasta é fundamental para manter o código limpo e modular, permitindo fácil reutilização de funções e componentes.
 
 ### Arquivos principais
+
 
 #### `index.html`
 
@@ -98,6 +101,24 @@ body {
 ```
 
 Esse estilo básico garante que a área do jogo ocupe toda a tela sem bordas adicionais. À medida que o jogo se desenvolve, você pode adicionar mais regras CSS, como por exemplo, estilização de elementos da interface, personalização do fundo da página, ou até animações visuais para melhorar a experiência do jogador.
+
+---
+
+#### **`config.js`**
+
+O arquivo `config.js` contém as configurações iniciais do jogo, especificamente para o Phaser. Aqui, são definidos parâmetros fundamentais como o tipo de renderização (no caso, `Phaser.AUTO`, que automaticamente escolhe o melhor renderizador disponível), a largura e altura da tela do jogo, além das configurações de física (como a gravidade e se o modo de depuração está ativado).
+
+- **Por que não precisam mexer**: Este arquivo contém configurações essenciais para o funcionamento do Phaser e da física do jogo. Os alunos não precisam alterar essas configurações, a menos que queiram mudar o comportamento do jogo (por exemplo, a resolução ou a gravidade).
+
+---
+
+#### **`index2.js`**
+
+O arquivo `index2.js` é onde o jogo é realmente inicializado. Ele importa a configuração definida em `config.js`, assim como as cenas que vão ser usadas no jogo. O código configura a lógica de conexão com o servidor (utilizando o `socket.io`) e também inicializa as cenas do jogo. Além disso, o arquivo cuida da criação e controle do jogo em si, incluindo o gerenciamento de áudio e o uso de servidores STUN para conexões em tempo real.
+
+- **Por que não precisam mexer**: Este arquivo contém a estrutura do jogo, incluindo as cenas e a inicialização do servidor de conexão. Os alunos não precisam mexer neste arquivo, a menos que estejam adicionando novas cenas ou funcionalidades específicas ao jogo.
+
+---
 
 No futuro, você poderá expandir esse arquivo com novos estilos à medida que o design do jogo for sendo aprimorado.
 
