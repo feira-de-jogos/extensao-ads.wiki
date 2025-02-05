@@ -59,7 +59,7 @@ O que você encontrará no `index.html`:
 1. **Carregamento do Phaser**  
    O Phaser é uma das principais bibliotecas utilizadas para o desenvolvimento do jogo. Ele é carregado diretamente de um CDN (Content Delivery Network) no seguinte trecho:
    ```
-   <script src="//cdn.jsdelivr.net/npm/phaser@3.11.0/dist/phaser.js"></script>
+    <script type="text/javascript" src="https://github.com/phaserjs/phaser/releases/download/v3.80.1/phaser.min.js"></script>
    ```
 
 2. **Inclusão de Arquivo CSS**  
@@ -100,3 +100,23 @@ body {
 Esse estilo básico garante que a área do jogo ocupe toda a tela sem bordas adicionais. À medida que o jogo se desenvolve, você pode adicionar mais regras CSS, como por exemplo, estilização de elementos da interface, personalização do fundo da página, ou até animações visuais para melhorar a experiência do jogador.
 
 No futuro, você poderá expandir esse arquivo com novos estilos à medida que o design do jogo for sendo aprimorado.
+
+### Outros arquivos importantes
+
+Além das pastas e arquivos principais, existem alguns arquivos de configuração que são essenciais para o funcionamento do projeto, mas que os alunos **não precisam alterar** diretamente.
+
+#### `package.json`
+
+Esse arquivo contém as dependências e configurações do projeto. Ele é importante para definir quais bibliotecas o projeto usa (como Phaser para o jogo e Socket.io para comunicação em tempo real). Também define o comando para rodar o servidor.
+
+- **Por que não precisam mexer**: O arquivo já está configurado para que o jogo funcione. Os alunos não precisam alterar nada aqui.
+
+#### `package-lock.json`
+
+Esse arquivo garante que todos os envolvidos no projeto usem as **mesmas versões** das bibliotecas, mesmo em computadores diferentes. Ele é criado automaticamente quando as dependências são instaladas.
+
+- **Por que não precisam mexer**: O arquivo é gerado pelo npm e não precisa de alterações manuais. Ele mantém tudo funcionando direitinho, sem interferência dos alunos.
+
+Esses arquivos são essenciais para o funcionamento do projeto, mas os alunos não precisam se preocupar com eles durante o desenvolvimento do jogo.
+
+
