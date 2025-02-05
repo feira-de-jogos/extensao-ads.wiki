@@ -1,6 +1,6 @@
 # Boilerplate
 
-## Oque é e como usamos?
+## O que é e como usamos?
 
 O conceito de _boilerplate_ na programação refere-se a trechos de código padrão ou estruturais que são reutilizados em múltiplos projetos, sem necessidade de muitas modificações. No nosso projeto, o _boilerplate_ funciona como um esqueleto inicial para o desenvolvimento do jogo, fornecendo a estrutura básica necessária para seu funcionamento, como organização de arquivos, inicialização do ambiente e configurações de dependências.
 
