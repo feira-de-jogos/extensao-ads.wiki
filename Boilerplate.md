@@ -138,6 +138,14 @@ Esse arquivo garante que todos os envolvidos no projeto usem as **mesmas versõe
 
 - **Por que não precisam mexer**: O arquivo é gerado pelo npm e não precisa de alterações manuais. Ele mantém tudo funcionando direitinho, sem interferência dos alunos.
 
+### `.eslintrc`
+
+Esse arquivo é uma configuração do ESLint, uma ferramenta que ajuda a garantir que o código siga boas práticas e evite erros comuns.
+
+
+- **Por que não precisam mexer**: Este arquivo já está configurado para ajudar na qualidade do código sem gerar erros desnecessários. Os alunos não precisam mexer nele, a menos que queiram adicionar novas regras de estilo.
+
+
 Esses arquivos são essenciais para o funcionamento do projeto, mas os alunos não precisam se preocupar com eles durante o desenvolvimento do jogo.
 
 
