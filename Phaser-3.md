@@ -46,7 +46,7 @@ Nessas funções acima temos passamos os valores 400 e 300 que representão as c
 
 Diferente das outras funções onde só vai ocorrer no momento que o jogo é aberto, a função `update` funciona como um loop (o código irá se repetir a todo momento), então aqueles trechos de código que precisaram ser executados a todo momento, precisam ser inseridos na função `update`.
 
-Exemplo de código da função `update` do [boilerplate](https://github.com/feira-de-jogos/extensao-ads/wiki/Boilerplate):
+Exemplo de código da função `update` do [boilerplate](Boilerplate.md):
 
 ```JS
 update() {

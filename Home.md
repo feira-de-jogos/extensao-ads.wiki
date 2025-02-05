@@ -1,13 +1,9 @@
 # COMEÇANDO
 Wiki desenvolvida com intuito de auxiliar o desenvolvimento dos jogos para o projeto **feira de jogos** que ocorre no IFSC São José. Para o desenvolvimento será utilizado HTML e a biblioteca Phaser do JavaScript. Os estudantes responsáveis por desenvolver os jogos para a feira são os alunos do integrado de Telecomunicações, e o desafio está em criar um jogo multiplayer (para dois jogadores). Os jogos desenvolvidos pelos alunos são então inseridos no site do [feira de jogos](https://feira-de-jogos.dev.br/).
 
-# SERVIDOR
+## [Boilerplate](Boilerplate.md)
+O conceito de boilerplate na programação refere-se a trechos de código padrão ou estruturais que são reutilizados em múltiplos projetos, sem necessidade de muitas modificações...
 
-## Configurando servidor 
 
-
-## Socket IO
-Socket.IO é uma biblioteca que permite baixa-latência, bidirecional e baseado em eventos de comunicação entre cliente e um servidor.
-
-## Express
-O Express é um framework para aplicativo da web do Node.js mínimo e flexível que fornece um conjunto robusto de recursos para aplicativos web e móveis. 
+## [Phaser](Phaser-3.md)
+Phaser é um framework de jogos HTML5 que visa ajudar os desenvolvedores a fazer jogos HTML5 poderosos e muito rapidamente...

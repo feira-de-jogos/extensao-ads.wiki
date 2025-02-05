@@ -59,27 +59,27 @@ Este é o arquivo HTML principal que serve como o ponto de entrada para o seu jo
 
 O que você encontrará no `index.html`:
 
-1. **Carregamento do [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3)**  
-   O [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3) é uma das principais bibliotecas utilizadas para o desenvolvimento do jogo. Ele é carregado diretamente de um CDN (Content Delivery Network) no seguinte trecho:
-   ```
+1. **Carregamento do [Phaser](Phaser-3.md)**  
+   O [Phaser](Phaser-3.md) é uma das principais bibliotecas utilizadas para o desenvolvimento do jogo. Ele é carregado diretamente de um CDN (Content Delivery Network) no seguinte trecho:
+   ```HTML
     <script type="text/javascript" src="https://github.com/phaserjs/phaser/releases/download/v3.80.1/phaser.min.js"></script>
    ```
 
 2. **Inclusão de Arquivo CSS**  
    A folha de estilo (`style.css`) é linkada, o que permite personalizar a aparência do jogo. A configuração inicial é simples, definindo apenas a margem do corpo da página:
-   ```
+   ```HTML
    <link rel="stylesheet" type="text/css" href="./style.css">
    ```
 
 3. **Inclusão de Scripts**  
    O arquivo `socket.io.js` é carregado para possibilitar a comunicação em tempo real, caso o jogo tenha funcionalidades de multiplayer ou interações entre servidores e clientes.
-   ```
+   ```HTML
    <script type="text/javascript" src="./socket.io/socket.io.js"></script>
    ```
 
 4. **Início do Jogo**  
-   O script principal que inicializa o jogo é o `index2.js`, que deve conter a lógica de inicialização do [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3) e as cenas do jogo:
-  ```
+   O script principal que inicializa o jogo é o `index2.js`, que deve conter a lógica de inicialização do [Phaser](Phaser-3.md) e as cenas do jogo:
+   ```HTML
    <script type="module" src="./js/index2.js"></script>
    ```
 
@@ -94,7 +94,7 @@ Esse arquivo é o ponto central para o carregamento e execução do jogo, e serv
 
 Este arquivo é responsável pelo estilo visual do jogo, permitindo que você defina a aparência da página HTML e da interface do jogo. Embora, no exemplo atual, o arquivo esteja bem simples, ele já contém uma regra que remove a margem padrão do corpo da página:
 
-```
+```CSS
 body {
     margin: 0;
 }
@@ -106,9 +106,9 @@ Esse estilo básico garante que a área do jogo ocupe toda a tela sem bordas adi
 
 #### **`config.js`**
 
-O arquivo `config.js` contém as configurações iniciais do jogo, especificamente para o [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3). Aqui, são definidos parâmetros fundamentais como o tipo de renderização (no caso, `Phaser.AUTO`, que automaticamente escolhe o melhor renderizador disponível), a largura e altura da tela do jogo, além das configurações de física (como a gravidade e se o modo de depuração está ativado).
+O arquivo `config.js` contém as configurações iniciais do jogo, especificamente para o [Phaser](Phaser-3.md). Aqui, são definidos parâmetros fundamentais como o tipo de renderização (no caso, `Phaser.AUTO`, que automaticamente escolhe o melhor renderizador disponível), a largura e altura da tela do jogo, além das configurações de física (como a gravidade e se o modo de depuração está ativado).
 
-- **Por que não precisam mexer**: Este arquivo contém configurações essenciais para o funcionamento do [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3) e da física do jogo. Os alunos não precisam alterar essas configurações, a menos que queiram mudar o comportamento do jogo (por exemplo, a resolução ou a gravidade).
+- **Por que não precisam mexer**: Este arquivo contém configurações essenciais para o funcionamento do [Phaser](Phaser-3.md) e da física do jogo. Os alunos não precisam alterar essas configurações, a menos que queiram mudar o comportamento do jogo (por exemplo, a resolução ou a gravidade).
 
 ---
 
@@ -128,7 +128,7 @@ Além das pastas e arquivos principais, existem alguns arquivos de configuraçã
 
 #### `package.json`
 
-Esse arquivo contém as dependências e configurações do projeto. Ele é importante para definir quais bibliotecas o projeto usa (como [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3) para o jogo e Socket.io para comunicação em tempo real). Também define o comando para rodar o servidor.
+Esse arquivo contém as dependências e configurações do projeto. Ele é importante para definir quais bibliotecas o projeto usa (como [Phaser](Phaser-3.md) para o jogo e Socket.io para comunicação em tempo real). Também define o comando para rodar o servidor.
 
 - **Por que não precisam mexer**: O arquivo já está configurado para que o jogo funcione. Os alunos não precisam alterar nada aqui.
 
