@@ -59,8 +59,8 @@ Este é o arquivo HTML principal que serve como o ponto de entrada para o seu jo
 
 O que você encontrará no `index.html`:
 
-1. **Carregamento do Phaser**  
-   O Phaser é uma das principais bibliotecas utilizadas para o desenvolvimento do jogo. Ele é carregado diretamente de um CDN (Content Delivery Network) no seguinte trecho:
+1. **Carregamento do [https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3](Phaser)**  
+   O [https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3](Phaser) é uma das principais bibliotecas utilizadas para o desenvolvimento do jogo. Ele é carregado diretamente de um CDN (Content Delivery Network) no seguinte trecho:
    ```
     <script type="text/javascript" src="https://github.com/phaserjs/phaser/releases/download/v3.80.1/phaser.min.js"></script>
    ```
@@ -78,7 +78,7 @@ O que você encontrará no `index.html`:
    ```
 
 4. **Início do Jogo**  
-   O script principal que inicializa o jogo é o `index2.js`, que deve conter a lógica de inicialização do Phaser e as cenas do jogo:
+   O script principal que inicializa o jogo é o `index2.js`, que deve conter a lógica de inicialização do [https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3](Phaser) e as cenas do jogo:
   ```
    <script type="module" src="./js/index2.js"></script>
    ```
@@ -106,9 +106,9 @@ Esse estilo básico garante que a área do jogo ocupe toda a tela sem bordas adi
 
 #### **`config.js`**
 
-O arquivo `config.js` contém as configurações iniciais do jogo, especificamente para o Phaser. Aqui, são definidos parâmetros fundamentais como o tipo de renderização (no caso, `Phaser.AUTO`, que automaticamente escolhe o melhor renderizador disponível), a largura e altura da tela do jogo, além das configurações de física (como a gravidade e se o modo de depuração está ativado).
+O arquivo `config.js` contém as configurações iniciais do jogo, especificamente para o [https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3](Phaser). Aqui, são definidos parâmetros fundamentais como o tipo de renderização (no caso, `Phaser.AUTO`, que automaticamente escolhe o melhor renderizador disponível), a largura e altura da tela do jogo, além das configurações de física (como a gravidade e se o modo de depuração está ativado).
 
-- **Por que não precisam mexer**: Este arquivo contém configurações essenciais para o funcionamento do Phaser e da física do jogo. Os alunos não precisam alterar essas configurações, a menos que queiram mudar o comportamento do jogo (por exemplo, a resolução ou a gravidade).
+- **Por que não precisam mexer**: Este arquivo contém configurações essenciais para o funcionamento do [https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3](Phaser) e da física do jogo. Os alunos não precisam alterar essas configurações, a menos que queiram mudar o comportamento do jogo (por exemplo, a resolução ou a gravidade).
 
 ---
 
@@ -128,7 +128,7 @@ Além das pastas e arquivos principais, existem alguns arquivos de configuraçã
 
 #### `package.json`
 
-Esse arquivo contém as dependências e configurações do projeto. Ele é importante para definir quais bibliotecas o projeto usa (como Phaser para o jogo e Socket.io para comunicação em tempo real). Também define o comando para rodar o servidor.
+Esse arquivo contém as dependências e configurações do projeto. Ele é importante para definir quais bibliotecas o projeto usa (como [https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3](Phaser) para o jogo e Socket.io para comunicação em tempo real). Também define o comando para rodar o servidor.
 
 - **Por que não precisam mexer**: O arquivo já está configurado para que o jogo funcione. Os alunos não precisam alterar nada aqui.
 
