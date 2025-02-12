@@ -1,0 +1,1 @@
+Usar o terminal, processos, usuários e permissões, sockets/portas (saber diferenciar), etc
