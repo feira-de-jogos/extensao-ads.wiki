@@ -1,1 +1,0 @@
-Sessão que irá abarcar a esquematização, referências e alguns resumos sobre o conteúdo teórico por trás da construção dos jogos.
