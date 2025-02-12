@@ -1,9 +1,23 @@
 # Revisão de redes de computadores
 ---
-- TCP/IP
-- ipv6 e ipv4
-- endereçamento e roteamento
-- mascara de rede
+- [History of the Internet](https://www.youtube.com/watch?v=9hIQjrMHTv4&ab_channel=picolsigns)
+- [Como funciona a Internet? Parte 1: O protocolo IP](https://www.youtube.com/watch?v=HNQD0qJ0TC4&list=PLQq8-9yVHyOYMFAc9v7Yb_cqmNMksEdrk&index=2&ab_channel=NICbrvideos)
+
+TCP/IP 
+- ipv6 e ipv4: [Fundamentos de Internet: IPv4 e IPv6](https://www.youtube.com/watch?v=Kn5ZPOgdQsQ&list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&index=3&ab_channel=EdersonTorresini)
+
+## Endereçamento
+|Faixa           |IPv4                        | IPv6      | Comentário|
+| -------------- |--------------------------- | --------- | ------------------------------- |
+| Loopback       | 127.0.0.0/8                | ::1/128   | Não saia do próprio equipamento |
+| Link local     | 169.254.0.0/16             | FE80::/64 | Dentro da própria rede, não sofre roteamento |
+| Multicast      | 224.0.0.0/4                | FF00::/8  | Salvo exceções, também não sofre roteamento|
+|                | 10.0.0.0/8                 |           ||
+|ULA/site local  | 172.16.0.0/12              | FC00::/7  ||
+|                | 192.168.0.0/16             |           ||
+| Global         | Resto das classes A, B e C | 2000::/3  ||
+
+- Roteamento
 - exemplo comunicação local via netcat (TCP ou UDP)
 - etc
 
