@@ -40,3 +40,7 @@ Implementação:
 [GitHub - open-easyrtc/open-easyrtc: Open-EasyRTC - Easy WebRTC stack](https://github.com/open-easyrtc/open-easyrtc)
 
 [RFC 4566: SDP: Session Description Protocol](https://datatracker.ietf.org/doc/html/rfc4566)
+
+
+---
+[Curso de node.js](https://www.youtube.com/watch?v=LLqq6FemMNQ)
