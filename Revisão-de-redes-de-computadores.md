@@ -1,6 +1,6 @@
 # Revisão de redes de computadores
----
-- [History of the Internet](https://www.youtube.com/watch?v=9hIQjrMHTv4&ab_channel=picolsigns)
+
+- Breve vídeo (em inglês) sobre a história da internet: [History of the Internet](https://www.youtube.com/watch?v=9hIQjrMHTv4&ab_channel=picolsigns)
 - [Como funciona a Internet? Parte 1: O protocolo IP](https://www.youtube.com/watch?v=HNQD0qJ0TC4&list=PLQq8-9yVHyOYMFAc9v7Yb_cqmNMksEdrk&index=2&ab_channel=NICbrvideos)
 
 - TCP/IP 
