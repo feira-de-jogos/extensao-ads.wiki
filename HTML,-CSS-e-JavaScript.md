@@ -15,7 +15,6 @@ Abaixo temos a estrutura básica do HTML:
 <body>
 
 </body>
-
 ```
 
 ## Elemento HTML
@@ -42,27 +41,33 @@ CSS (Cascading Style Sheets) é uma linguagem usada para descrever o estilo e a 
 ### Estrutura Básica do CSS
 O CSS pode ser inserido de três formas em um arquivo HTML:
 1. **Inline**: Usando o atributo ```style``` diretamente na tag HTML.
-   ```<h1 style="color: blue;">Título em Azul</h1>```
+   ```
+      <h1 style="color: blue;">Título em Azul</h1>
+   ```
 2. **Interno**: Dentro de uma tag ```<style>``` no cabeçalho do HTML.
-   ```<style>```
-       ```h1 { color: blue; }```
-   ```</style>```
+   ```
+   <style>
+       h1 { color: blue; }
+   </style>
+   ```
+
 3. **Externo**: Em um arquivo CSS separado, referenciado no ```<head>``` do HTML.
    ```<link rel="stylesheet" href="style.css">```
 
 ### Seletores CSS
 Os seletores são usados para aplicar estilos a elementos HTML específicos. Aqui estão alguns tipos comuns:
+
 - **Seletores de Tipo**: Aplica estilos a todos os elementos de um tipo específico. Exemplo: ```h1 { color: blue; }``` aplica o estilo a todos os ```<h1>```.
-- **Seletores de Classe**: Usando um ponto (```.```) antes do nome da classe. Exemplo: ```.titulo { font-size: 24px; }```.
-- **Seletores de ID**: Usando um ```# ```antes do ID. Exemplo: ```#banner { background-color: red; }```.
-- **Seletores Combinados**: Combinação de seletores. Exemplo: ```h1.titulo { color: blue; }``` aplica o estilo apenas aos ```<h1>``` com a classe ```titulo```.
+- **Seletores de Classe**: Usando um ponto (".") antes do nome da classe. Exemplo: ```.titulo { font-size: 24px; }```.
+- **Seletores de ID**: Usando um "#" antes do ID. Exemplo: ```#banner { background-color: red; }```.
+- **Seletores Combinados**: Combinação de seletores. Exemplo: ```h1.titulo { color: blue; }``` aplica o estilo apenas aos ```<h1>``` com a classe "titulo".
 
 ### Propriedades Comuns
-- **```color```**: Define a cor do texto.
-- **```background-color```**: Define a cor de fundo.
-- **```font-size```**: Define o tamanho da fonte.
-- **```margin```**: Define o espaço externo ao redor do elemento.
-- **```padding```**: Define o espaço interno entre o conteúdo e a borda do elemento.
+- **"color"**: Define a cor do texto.
+- **"background-color"**: Define a cor de fundo.
+- **"font-size"**: Define o tamanho da fonte.
+- **"margin"**: Define o espaço externo ao redor do elemento.
+- **"padding"**: Define o espaço interno entre o conteúdo e a borda do elemento.
 
 ---
 # JavaScript
@@ -71,24 +76,30 @@ JavaScript é uma linguagem de programação que permite adicionar interatividad
 ### Estrutura Básica do JavaScript
 O JavaScript pode ser inserido em um arquivo HTML de duas maneiras principais:
 1. **Inline**: Dentro de uma tag ```<script>``` no próprio HTML.
-   ```<script>```
-       ```console.log('Olá, Mundo!');```
-   ```</script>```
+   ```<script>
+       console.log('Olá, Mundo!');
+   </script>```
 2. **Externo**: Em um arquivo ```.js``` separado, referenciado no HTML.
    ```<script src="js/mapa.js"></script>```
 
 ### Sintaxe Básica
-- **Declaração de Variáveis**: Usamos ```let```, ```const``` ou ```var``` para declarar variáveis.
-   ```let nome = 'João';```
-   ```const idade = 20;```
+- **Declaração de Variáveis**: Usamos "let", "const" ou "var" para declarar variáveis.
+   ```
+       let nome = 'João'; 
+       const idade = 20;
+    ```
 - **Funções**: Usamos funções para agrupar blocos de código que podem ser reutilizados.
-   ```function saudacao(nome) {```
-       ```console.log('Olá, ' + nome);```
-   ```}```
+   ```
+       function saudacao(nome) { 
+          console.log('Olá, ' + nome); 
+       }
+    ```
 - **Eventos**: São ações que o usuário pode realizar, como clicar em um botão ou pressionar uma tecla. Exemplo:
-   ```document.getElementById('botao').addEventListener('click', function() {```
-       ```alert('Botão clicado!');```
-   ```});```
+   ```
+     document.getElementById('botao').addEventListener('click', function() { 
+         alert('Botão clicado!'); }
+     );
+   ```
 
 ### JavaScript no Jogo
 No Phaser, o JavaScript é usado para diversas funções, como por exemplo:
