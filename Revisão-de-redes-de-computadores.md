@@ -1,5 +1,3 @@
-# Revisão de redes de computadores
-
 Vídeos breves para ter um panorama geral sobre a história da internet e protocolo IP:
 
 * [History of the Internet](https://www.youtube.com/watch?v=9hIQjrMHTv4&ab_channel=picolsigns)
@@ -18,9 +16,13 @@ Faixas de IPv4 e IPv6 colocados lado a lado e um breve resumo do alcance dessas 
 | ULA/site local | 192.168.0.0/16             | FC00::/7  | Pode sofrer roteamento dentro do seu sistema, intra-AS |
 | Global         | Resto das classes A, B e C | 2000::/3  | Intet-AS, conexão com internet |
 
+### Máscara de rede
+Em resumo, a máscara de rede define o "tamanho" da rede para hosts.
+Exemplo:
+C | 110 | 192.0.0.1 | 223.255.255.254 | 255.255.255.0 | /24
 
 - exemplo comunicação local via netcat (TCP ou UDP)
-- etc
+
 
 * Caso necessário, é recomendável ver o vídeo feito pelo professor Ederson: [Fundamentos de Internet: IPv4 e IPv6](https://youtu.be/Kn5ZPOgdQsQ?list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&t=439)
 
