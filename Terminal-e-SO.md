@@ -5,7 +5,7 @@ Relembrando alguns pontos sobre Linux:
 * case sensitive: Caracteres maiúsculos ou minúsculos são diferentes;
 * tab completion: Ao apertar tab, o shell completa o texto;
 * Terminais: ctrl + alt + fn (n = 1, 2, 3, ..., 6), sendo o 1, o modo gráfico;
-* Comando 'man': manual do sistema.
+* Comando 'man': manual do sistema. É possível usar o --help também, são parecidos.
 
 | Comando | Descrição |
 | -- | -- |
@@ -16,7 +16,25 @@ Relembrando alguns pontos sobre Linux:
 | G | Última linha |
 | /texto | Procurar 'texto' |
 
+* Alguns outros comandos importantes
+|Comando | Descrição |
+| -- | -- |
+| pwd | lista o diretório atual |
+| history [opções] | lista o histórico dos comandos utilizados |
+| clear | apaga os dados presentes na tela |
+| reset | reinicia o terminal |
+| cd <diretorio> | muda de diretório corrente para o diretório escolhido |
+| ls [opções][diretorio] | lista os arquivos do diretório atual |
+| cp [opções][origem][destino] | copia de origem para destino |
+| mv [opções][origem][destino]| move de origem para destino |
+| mkdir [opções][diretório] | cria a pasta diretório |
+| rm [opções][arquivo] | remove o arquivo |
+| rmdir [opções][diretório] | remove o diretório |
+| cat [arquivo] | lista o conteúdo do arquivo |
+| reboot | reinicia o computador |
+| halt | desliga o computador |
 
+E assim por diante...
 
 
 Usar o terminal:
