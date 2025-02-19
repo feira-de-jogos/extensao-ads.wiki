@@ -7,3 +7,6 @@ O conceito de boilerplate na programação refere-se a trechos de código padrã
 
 ## [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3)
 Phaser é um framework de jogos HTML5 que visa ajudar os desenvolvedores a fazer jogos HTML5 poderosos e muito rapidamente...
+
+## [Revisão de Redes de Computadores](https://github.com/feira-de-jogos/extensao-ads/wiki/Revis%C3%A3o-de-redes-de-computadores)
+Revisão sobre IPs, TCP/UDP e DNS.
