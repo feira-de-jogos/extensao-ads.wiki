@@ -50,6 +50,7 @@ E assim por diante...
 * Gerenciamento de pacotes
 Exemplo de comandos para instalação e remoção de pacotes:
 
+| Comando |
 | -- |
 | sudo apt-get update |
 | sudo apt-get install nome-do-pacote |
