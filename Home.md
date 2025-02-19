@@ -13,3 +13,6 @@ Revisão sobre IPs, TCP/UDP e DNS.
 
 ## [Terminal/Shell/Linux](https://github.com/feira-de-jogos/extensao-ads/wiki/Terminal)
 Resumo com alguns comandos e informações mais importantes sobre linux e shell.
+
+## [HTML, CSS E JavaScript](https://github.com/feira-de-jogos/extensao-ads/wiki/HTML,-CSS-e-JavaScript)
+O HTML (Linguagem de Marcação de Hipertexto) é a linguagem que estrutura o conteúdo da Web; CSS (Cascading Style Sheets) é uma linguagem usada para descrever o estilo e a aparência de um documento HTML; JavaScript é uma linguagem de programação que permite adicionar interatividade e dinamicidade a páginas web...
