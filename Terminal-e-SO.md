@@ -47,7 +47,7 @@ E assim por diante...
 | Superior | .. |
 | Anterior | - |
 
-* Gerenciamento de pacotes
+## Gerenciamento de pacotes
 Exemplo de comandos para instalação e remoção de pacotes:
 
 | Comando |
@@ -58,11 +58,28 @@ Exemplo de comandos para instalação e remoção de pacotes:
 
 Saiba mais em [Entendendo o Gerenciamento de Pacotes no Linux](https://guialinux.com.br/entendendo-o-gerenciamento-de-pacotes-no-linux/)
 
+## Usuários e Permissionamento
+### CHMOD
+Muda a permissão de acesso a um arquivo ou diretório
 
-Diferença entre linguagem compilada e interpretada, saber como rodar um arquivo compilado ou interpretado (não tem a ver com saber programar)
+| Comando |
+| -- |
+| chmod [opções][permissões][arquivo] |
 
-Gerenciamento de pacotes (APT), usar IP (rota, endereçamento, …), etc
+* Opções interessantes: R (recursive)
+* Permissões: 
+** ugoa -> Dono (u), Grupo (g), outros (o) e todos (a)
+** +-= -> Adiciona (+), retira (-), define (=) a permissão
+** rwx -> leitura (read), escrita (write), acesso (execute), permissão a ser alterada
+** Códigos octais podem ser usados:
 
-
----
-SO: sockets/portas, processos, usuários, permissões, saber diferenciar as portas
+| Tipo de permissão | rwx | Permissão |
+| -- | -- | -- |
+| 0 | 000 | Nenhuma permissão |
+| 1 | 001 | Execução (--x) |
+| 2 | 010 | Escrita (-w-) |
+| 3 | 011 | Escrita e execução (-wx) |
+| 4 | 100 | Leitura (r--) |
+| 5 | 101 | Leitura e execução (r-x) |
+| 6 | 110 | Leitura e escrita (rw-) |
+| 7 | 111 | Leitura, escrita e execução (rwx) |
