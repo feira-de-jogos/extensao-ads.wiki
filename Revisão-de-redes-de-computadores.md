@@ -44,7 +44,8 @@ Exemplo para o IPv4:
 | nc -n | ignora pesquisas de DNS |
 | nc -v | oferece saída detalhada |
 
-
+* Mais comandos podem ser encontrados aqui: [Como usar o Netcat: exemplos e lista de comandos](https://www.varonis.com/pt-br/blog/netcat-commands)
+---
 * Caso haja necessidade, é recomendável assistir ao vídeo feito pelo professor Ederson, inclui também exemplo de utilização do netcat: [Fundamentos de Internet: IPv4 e IPv6](https://youtu.be/Kn5ZPOgdQsQ?list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&t=439)
 
 ## DNS
