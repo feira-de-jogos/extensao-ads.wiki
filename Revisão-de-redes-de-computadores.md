@@ -23,7 +23,7 @@ Exemplo para o IPv4:
 | -- | -- | -- | -- | -- | -- |
 | C | 110 | 192.0.0.1 | 223.255.255.254 | 255.255.255.0 | /24 | 
 
-* Neste vídeo é possível ter uma explicação mais detalhada no vídeo: [O que são a máscara de rede e sub-rede](https://www.youtube.com/watch?v=Tox1UY29sJU&t=2s&pp=ygUXbcOhc2NhcmEgZGUgcmVkZSByZXN1bW8%3D)
+* Neste vídeo é possível ter uma explicação mais detalhada: [O que são a máscara de rede e sub-rede](https://www.youtube.com/watch?v=Tox1UY29sJU&t=2s&pp=ygUXbcOhc2NhcmEgZGUgcmVkZSByZXN1bW8%3D)
 
 ## TCP/UDP: Comunicação local via netcat
 * Noções básicas do Netcat
