@@ -25,10 +25,27 @@ C | 110 | 192.0.0.1 | 223.255.255.254 | 255.255.255.0 | /24
 
 * Neste vídeo é possível ter uma explicação mais detalhada no vídeo: [O que são a máscara de rede e sub-rede](https://www.youtube.com/watch?v=Tox1UY29sJU&t=2s&pp=ygUXbcOhc2NhcmEgZGUgcmVkZSByZXN1bW8%3D)
 
-- exemplo comunicação local via netcat (TCP ou UDP)
+## TCP/UDP: Comunicação local via netcat
+* Noções básicas do Netcat
+nc [options] [host] [port] – como padrão, este comando realizará um escaneamento de porta
+
+nc -l [host] [port] – aciona um ouvinte na porta especificada
+
+* Sinalizadores de comandos do Netcat
+nc -4 – usa apenas IPv4
+
+nc -6 – usa IPv6
+
+nc -u – usa UDP em vez de TCP
+
+nc -k -l – continua ouvindo após a desconexão
+
+nc -n – ignora pesquisas de DNS
+
+nc -v – oferece saída detalhada
 
 
-* Caso necessário, é recomendável ver o vídeo feito pelo professor Ederson: [Fundamentos de Internet: IPv4 e IPv6](https://youtu.be/Kn5ZPOgdQsQ?list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&t=439)
+* Caso haja necessidade, é recomendável assistir ao vídeo feito pelo professor Ederson, inclui também exemplo de utilização do netcat: [Fundamentos de Internet: IPv4 e IPv6](https://youtu.be/Kn5ZPOgdQsQ?list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&t=439)
 
 ## DNS
 - Leitura importante sobre DNS: [O que significa DNS e como a internet funciona | Cloudflare](https://www.cloudflare.com/pt-br/learning/dns/what-is-dns/)  - “O que é DNS?”, “Segurança de DNS”, “Tipos de Servidor de DNS”, “Registro DNS” (os principais são A, CNAME, NS e SOA)
