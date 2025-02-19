@@ -37,10 +37,26 @@ Relembrando alguns pontos sobre Linux:
 
 E assim por diante...
 
+* Diretórios importantes:
 
-Usar o terminal:
+| Diretório | Símbolo |
+| -- | -- |
+| Raiz | / |
+| Home | ~ |
+| Atual | . |
+| Superior | .. |
+| Anterior | - |
 
-Ler e interpretar mensagens do terminal, mais interação com terminal e não tanto comandos, mas também é importante
+* Gerenciamento de pacotes
+Exemplo de comandos para instalação e remoção de pacotes:
+
+| -- | -- |
+| sudo apt-get update |
+| sudo apt-get install nome-do-pacote |
+| sudo apt-get remove nome-do-pacote |
+
+Saiba mais em [Entendendo o Gerenciamento de Pacotes no Linux](https://guialinux.com.br/entendendo-o-gerenciamento-de-pacotes-no-linux/)
+
 
 Diferença entre linguagem compilada e interpretada, saber como rodar um arquivo compilado ou interpretado (não tem a ver com saber programar)
 
