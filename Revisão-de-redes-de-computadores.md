@@ -6,24 +6,23 @@ Vídeos breves para ter um panorama geral sobre a história da internet e protoc
 
 * [Como funciona a Internet? Parte 1: O protocolo IP](https://www.youtube.com/watch?v=HNQD0qJ0TC4&list=PLQq8-9yVHyOYMFAc9v7Yb_cqmNMksEdrk&index=2&ab_channel=NICbrvideos)
 
-
-## Endereçamento
-|Faixa           |IPv4                        | IPv6      | Comentário|
+## Endereçamento e roteamento
+Faixas de IPv4 e IPv6 colocados lado a lado e um breve resumo do alcance dessas faixas:
+| Faixa          | IPv4                       | IPv6      | Alcance |
 | -------------- |--------------------------- | --------- | ------------------------------- |
 | Loopback       | 127.0.0.0/8                | ::1/128   | Não saia do próprio equipamento |
 | Link local     | 169.254.0.0/16             | FE80::/64 | Dentro da própria rede, não sofre roteamento |
 | Multicast      | 224.0.0.0/4                | FF00::/8  | Salvo exceções, também não sofre roteamento|
-| ULA/site local | 10.0.0.0/8                 | FC00::/7  ||
-| ULA/site local | 172.16.0.0/12              | FC00::/7  ||
-| ULA/site local | 192.168.0.0/16             | FC00::/7  ||
-| Global         | Resto das classes A, B e C | 2000::/3  ||
-
-- ipv6 e ipv4: [Fundamentos de Internet: IPv4 e IPv6](https://www.youtube.com/watch?v=Kn5ZPOgdQsQ&list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&index=3&ab_channel=EdersonTorresini)
+| ULA/site local | 10.0.0.0/8                 | FC00::/7  | Pode sofrer roteamento dentro do seu sistema, intra-AS |
+| ULA/site local | 172.16.0.0/12              | FC00::/7  | Pode sofrer roteamento dentro do seu sistema, intra-AS |
+| ULA/site local | 192.168.0.0/16             | FC00::/7  | Pode sofrer roteamento dentro do seu sistema, intra-AS |
+| Global         | Resto das classes A, B e C | 2000::/3  | Intet-AS, conexão com internet |
 
 
-- Roteamento
 - exemplo comunicação local via netcat (TCP ou UDP)
 - etc
+
+* Caso necessário, é recomendável ver o vídeo feito pelo professor Ederson: [Fundamentos de Internet: IPv4 e IPv6](https://youtu.be/Kn5ZPOgdQsQ?list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&t=439)
 
 ## DNS
 - Leitura importante sobre DNS: [O que significa DNS e como a internet funciona | Cloudflare](https://www.cloudflare.com/pt-br/learning/dns/what-is-dns/)  - “O que é DNS?”, “Segurança de DNS”, “Tipos de Servidor de DNS”, “Registro DNS” (os principais são A, CNAME, NS e SOA)
