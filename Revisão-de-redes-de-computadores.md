@@ -54,4 +54,4 @@ Exemplo para o IPv4:
 - DNS root servers: [Root Server Technical Operations Association](https://root-servers.org/)
 
 ---
-Leitura do livro [High Performance Browser Networking (O'Reilly)](https://hpbn.co/)  → Redes: capítulos 1, 2, 3, 4, 5, 6 e 7;
+Para os que amam se aventurar na grande Rede das Redes, a leitura do livro [High Performance Browser Networking (O'Reilly)](https://hpbn.co/): capítulos 1, 2, 3, 4, 5, 6 e 7 é recomendada.
