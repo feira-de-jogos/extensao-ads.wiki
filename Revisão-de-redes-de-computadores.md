@@ -27,7 +27,7 @@ Exemplo para o IPv4:
 
 ## TCP/UDP: Comunicação local via netcat
 * Noções básicas do Netcat
-Comando | Descrição |
+Comando | Descrição
 -- | --
 nc [options] [host] [port] | como padrão, este comando realizará um escaneamento de porta
 nc -l [host] [port] | aciona um ouvinte na porta especificada
