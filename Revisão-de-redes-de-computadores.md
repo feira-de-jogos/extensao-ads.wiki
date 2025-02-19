@@ -19,6 +19,8 @@ Faixas de IPv4 e IPv6 colocados lado a lado e um breve resumo do alcance dessas 
 ### Máscara de rede
 Em resumo, a máscara de rede define o "tamanho" da rede para hosts.
 Exemplo:
+Classe | Bits iniciais | Início | Fim | Máscara de sub-rede padrão | Notação CIDR
+-- | -- | -- | -- | -- | --
 C | 110 | 192.0.0.1 | 223.255.255.254 | 255.255.255.0 | /24
 
 - exemplo comunicação local via netcat (TCP ou UDP)
