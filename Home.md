@@ -10,3 +10,5 @@ Phaser é um framework de jogos HTML5 que visa ajudar os desenvolvedores a fazer
 
 ## [Revisão de Redes de Computadores](https://github.com/feira-de-jogos/extensao-ads/wiki/Revis%C3%A3o-de-redes-de-computadores)
 Revisão sobre IPs, TCP/UDP e DNS.
+
+## [Terminal/Shell/Linux](https://github.com/feira-de-jogos/extensao-ads/wiki/Terminal)
