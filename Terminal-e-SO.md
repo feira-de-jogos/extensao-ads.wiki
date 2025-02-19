@@ -17,6 +17,7 @@ Relembrando alguns pontos sobre Linux:
 | /texto | Procurar 'texto' |
 
 * Alguns outros comandos importantes
+
 |Comando | Descrição |
 | -- | -- |
 | pwd | lista o diretório atual |
