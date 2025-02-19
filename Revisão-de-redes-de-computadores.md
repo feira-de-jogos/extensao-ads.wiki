@@ -28,8 +28,8 @@ C | 110 | 192.0.0.1 | 223.255.255.254 | 255.255.255.0 | /24
 ## TCP/UDP: Comunicação local via netcat
 * Noções básicas do Netcat
 | comando | Descrição |
-| --- | --- |
-| nc [options] [host] [port] | como padrão, este comando realizará um escaneamento de porta
+| --- -| --- |
+| nc [options] [host] [port] | como padrão, este comando realizará um escaneamento de porta |
 
 nc -l [host] [port] – aciona um ouvinte na porta especificada
 
