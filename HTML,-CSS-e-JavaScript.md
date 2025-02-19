@@ -29,11 +29,28 @@ Em HTML nos temos os elementos e as partes que o formam:
 
 > Alguns elementos não possuem tag de fechamento. Elemento que não possue tag de fechamento é chamado de elemento vazio 
 
+### Exemplo de elementos:
+
+- Botão: `<button> </button>` 
+- Link: `<a href=""> </a>`
+- Imagem: `<img src="" alt="">`
+- Divisão: `<div> </div>` 
+
 ## head
-É onde encontramos algumas configurações da página, e onde referênciamos arquivos externos.
+É onde encontramos algumas configurações da página, colocamos um titulo para a página (dentro do elemento <tittle>) e onde referênciamos arquivos externos.
+
+Exemplo de um arquivo de estilo aplicado a página (CSS):
+
+```HTML
+<head>
+...
+    <link rel="stylesheet" type="text/css" href="">
+...
+</head>
+```
 
 ## body
-Tudo o que deve aparecer na página deve estar no `body`.
+Tudo o que deve aparecer na página deve estar no body. Textos, imagens, botões, entre outros.
 
 # CSS
 CSS (Cascading Style Sheets) é uma linguagem usada para descrever o estilo e a aparência de um documento HTML. Ele permite que você controle o layout, as cores, as fontes e muitos outros aspectos visuais de uma página web.
