@@ -6,6 +6,7 @@ Relembrando alguns pontos sobre Linux:
 * tab completion: Ao apertar tab, o shell completa o texto;
 * Terminais: ctrl + alt + fn (n = 1, 2, 3, ..., 6), sendo o 1, o modo gráfico;
 * Comando 'man': manual do sistema.
+
 | Comando | Descrição |
 | -- | -- |
 | man <comando> | Manual do comando |
