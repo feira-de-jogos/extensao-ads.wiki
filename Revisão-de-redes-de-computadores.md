@@ -27,22 +27,21 @@ C | 110 | 192.0.0.1 | 223.255.255.254 | 255.255.255.0 | /24
 
 ## TCP/UDP: Comunicação local via netcat
 * Noções básicas do Netcat
-nc [options] [host] [port] – como padrão, este comando realizará um escaneamento de porta
+| comando | Descrição |
+| --- | --- |
+| nc [options] [host] [port] | como padrão, este comando realizará um escaneamento de porta
 
 nc -l [host] [port] – aciona um ouvinte na porta especificada
 
 * Sinalizadores de comandos do Netcat
-nc -4 – usa apenas IPv4
-
-nc -6 – usa IPv6
-
-nc -u – usa UDP em vez de TCP
-
-nc -k -l – continua ouvindo após a desconexão
-
-nc -n – ignora pesquisas de DNS
-
-nc -v – oferece saída detalhada
+| comando | Descrição |
+| --- | --- |
+| nc -4 | usa apenas IPv4 |
+| nc -6 | usa IPv6 |
+| nc -u | usa UDP em vez de TCP |
+| nc -k -l | continua ouvindo após a desconexão |
+| nc -n | ignora pesquisas de DNS |
+| nc -v | oferece saída detalhada |
 
 
 * Caso haja necessidade, é recomendável assistir ao vídeo feito pelo professor Ederson, inclui também exemplo de utilização do netcat: [Fundamentos de Internet: IPv4 e IPv6](https://youtu.be/Kn5ZPOgdQsQ?list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&t=439)
