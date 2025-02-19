@@ -1,11 +1,9 @@
 # Revisão de redes de computadores
 
-- Breve vídeo (em inglês) sobre a história da internet: [History of the Internet](https://www.youtube.com/watch?v=9hIQjrMHTv4&ab_channel=picolsigns)
-- Breve vídeo sobre o protocolo IP: [Como funciona a Internet? Parte 1: O protocolo IP](https://www.youtube.com/watch?v=HNQD0qJ0TC4&list=PLQq8-9yVHyOYMFAc9v7Yb_cqmNMksEdrk&index=2&ab_channel=NICbrvideos)
+## Breve vídeo (em inglês) sobre a história da internet: [History of the Internet](https://www.youtube.com/watch?v=9hIQjrMHTv4&ab_channel=picolsigns)
+## Protocolo IP: [Como funciona a Internet? Parte 1: O protocolo IP](https://www.youtube.com/watch?v=HNQD0qJ0TC4&list=PLQq8-9yVHyOYMFAc9v7Yb_cqmNMksEdrk&index=2&ab_channel=NICbrvideos)
 
-- TCP/IP 
-
-- ipv6 e ipv4: [Fundamentos de Internet: IPv4 e IPv6](https://www.youtube.com/watch?v=Kn5ZPOgdQsQ&list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&index=3&ab_channel=EdersonTorresini)
+### Panorama geral sobre IP:
 
 ## Endereçamento
 |Faixa           |IPv4                        | IPv6      | Comentário|
@@ -17,6 +15,9 @@
 | ULA/site local | 172.16.0.0/12              | FC00::/7  ||
 | ULA/site local | 192.168.0.0/16             | FC00::/7  ||
 | Global         | Resto das classes A, B e C | 2000::/3  ||
+
+- ipv6 e ipv4: [Fundamentos de Internet: IPv4 e IPv6](https://www.youtube.com/watch?v=Kn5ZPOgdQsQ&list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&index=3&ab_channel=EdersonTorresini)
+
 
 - Roteamento
 - exemplo comunicação local via netcat (TCP ou UDP)
