@@ -49,9 +49,12 @@ Exemplo para o IPv4:
 * Caso haja necessidade, é recomendável assistir ao vídeo feito pelo professor Ederson, inclui também exemplo de utilização do netcat: [Fundamentos de Internet: IPv4 e IPv6](https://youtu.be/Kn5ZPOgdQsQ?list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&t=439)
 
 ## DNS
-- Leitura importante sobre DNS: [O que significa DNS e como a internet funciona | Cloudflare](https://www.cloudflare.com/pt-br/learning/dns/what-is-dns/)  - “O que é DNS?”, “Segurança de DNS”, “Tipos de Servidor de DNS”, “Registro DNS” (os principais são A, CNAME, NS e SOA)
+Recomendação de leituras:
+* [O que significa DNS e como a internet funciona | Cloudflare](https://www.cloudflare.com/pt-br/learning/dns/what-is-dns/)
+* [DNS Explained. Hierarchy and Architecture](https://dev.to/blake/dns-explained-hierarchy-and-architecture-18pj)
+* [Root Server Technical Operations Association](https://root-servers.org/)
 
-- DNS root servers: [Root Server Technical Operations Association](https://root-servers.org/)
+Para aprofundar um pouco mais, é possível assistir ao vídeo do professor Ederson [Fundamentos de Internet: domínios e registros DNS](https://www.youtube.com/watch?v=uNrZFsXNQJc&list=PLje9mMro7hT178mxbXcfcnfhbJCufl3Kd&index=5&t=2s&ab_channel=EdersonTorresini)
 
 ---
 Para os que amam se aventurar na grande Rede das Redes, a leitura do livro [High Performance Browser Networking (O'Reilly)](https://hpbn.co/): capítulos 1, 2, 3, 4, 5, 6 e 7 é recomendada.
