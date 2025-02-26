@@ -20,18 +20,18 @@ Relembrando alguns pontos sobre Linux:
 
 |Comando | Descrição |
 | -- | -- |
-| pwd | lista o diretório atual |
-| history [opções] | lista o histórico dos comandos utilizados |
+| pwd | lista o diretório atual |  |
+| history | lista o histórico dos comandos utilizados |
 | clear | apaga os dados presentes na tela |
 | reset | reinicia o terminal |
-| cd <diretorio> | muda de diretório corrente para o diretório escolhido |
-| ls [opções][diretorio] | lista os arquivos do diretório atual |
-| cp [opções][origem][destino] | copia de origem para destino |
-| mv [opções][origem][destino]| move de origem para destino |
-| mkdir [opções][diretório] | cria a pasta diretório |
-| rm [opções][arquivo] | remove o arquivo |
-| rmdir [opções][diretório] | remove o diretório |
-| cat [arquivo] | lista o conteúdo do arquivo |
+| cd | muda de diretório corrente para o diretório escolhido, exemplo ```cd ~``` muda para Home |
+| ls | lista os arquivos do diretório atual, algumas opções: -a (lista tudo) |
+| cp | copia de origem para destino |
+| mv  move de origem para destino |
+| mkdir | cria a pasta diretório |
+| rm | remove o arquivo |
+| rmdir | remove o diretório |
+| cat | lista o conteúdo do arquivo |
 | reboot | reinicia o computador |
 | halt | desliga o computador |
 
