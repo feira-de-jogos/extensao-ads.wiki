@@ -25,7 +25,7 @@ Relembrando alguns pontos sobre Linux:
 | clear | apaga os dados presentes na tela |
 | reset | reinicia o terminal |
 | cd | muda de diretório corrente para o diretório escolhido, exemplo ```cd ~``` muda para Home |
-| ls | lista os arquivos do diretório atual, algumas opções: -a (lista tudo) |
+| ls | lista os arquivos do diretório atual, algumas opções podem ser vistas [aqui](https://guialinux.uniriotec.br/ls/) |
 | cp | copia de origem para destino |
 | mv  move de origem para destino |
 | mkdir | cria a pasta diretório |
