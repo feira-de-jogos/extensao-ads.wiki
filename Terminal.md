@@ -26,12 +26,12 @@ Relembrando alguns pontos sobre Linux:
 | reset | reinicia o terminal |
 | cd | muda de diretório corrente para o diretório escolhido, exemplo ```cd ~``` muda para Home |
 | ls | lista os arquivos do diretório atual, algumas opções podem ser vistas [aqui](https://guialinux.uniriotec.br/ls/) |
-| cp | copia de origem para destino |
-| mv  move de origem para destino |
-| mkdir | cria a pasta diretório |
-| rm | remove o arquivo |
-| rmdir | remove o diretório |
-| cat | lista o conteúdo do arquivo |
+| cp | copia arquivos, veja opções e exemplos [aqui](https://guialinux.uniriotec.br/cp/) |
+| mv | move arquivos, veja opções e exemplos [aqui](https://guialinux.uniriotec.br/mv/)|
+| mkdir | cria diretório |
+| rm | remove arquivos, com a opção -r é possível remover diretórios e subdiretórios, veja mais opções e exemplos [aqui](https://guialinux.uniriotec.br/rm/)|
+| rmdir | remove o diretório (se estiver vazio) |
+| cat | lista o conteúdo de um arquivo |
 | reboot | reinicia o computador |
 | halt | desliga o computador |
 
