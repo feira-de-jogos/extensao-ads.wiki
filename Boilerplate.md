@@ -12,15 +12,25 @@ Para utilizar o boilerplate, siga os passos abaixo para configurar o ambiente de
 
 <br>
 
-1. Clonar o repositório
-```
-git clone https://github.com/feira-de-jogos/extensao-ads
-``` 
-2. Instalar dependências
+1. Clone o repositório
 
-```
-npm install
-```
+  ```bash
+  git clone https://github.com/link/para/o/repositório
+  ```
+
+2. Instalação
+
+  ```bash
+  npm install
+  ```
+
+3. Executando
+
+  ```bash
+  npm start
+  ```
+
+4. O jogo irá rodar na [porta 3000](http://localhost:3000/) no seu navegador.
 
 <br>
 
@@ -48,45 +58,27 @@ Manter os arquivos gráficos organizados na pasta `assets` ajuda a evitar confus
 
 #### Pasta `js`
 
-A pasta `js` contém o código JavaScript principal do projeto. É aqui onde você irá colocar a maior parte da lógica do seu jogo, incluindo o controle de personagens, movimentos, interações e outros comportamentos do jogo. A estrutura dessa pasta é fundamental para manter o código limpo e modular, permitindo fácil reutilização de funções e componentes.
+A pasta `js` contém o código JavaScript principal do projeto. Aqui você encontrará o arquivo responsável pela inicialização do jogo, o controle das cenas e a comunicação com o servidor. O código é modularizado, e você irá adicionar a maior parte da lógica do seu jogo nesta pasta.
 
 ### Arquivos principais
 
+#### `index.js`
 
-#### `index.html`
+Este é o arquivo principal que inicializa o jogo. Ele lida com a configuração do **Phaser**, o carregamento das cenas e a comunicação em tempo real com o servidor.
 
-Este é o arquivo HTML principal que serve como o ponto de entrada para o seu jogo. Ele contém a estrutura básica da página e faz a inclusão dos arquivos necessários para o funcionamento do jogo, como bibliotecas externas, folhas de estilo e scripts.
+1. **Configuração do Phaser**  
+   O jogo é inicializado com as configurações definidas em `config/config.js`. O código cria uma nova instância de `Phaser.Game` e a configura com o objeto de configuração.
 
-O que você encontrará no `index.html`:
+2. **Carregamento de Cenas**  
+   As cenas do jogo são carregadas e organizadas. As cenas são configuradas através do método `this.scene.add()`, e a primeira cena é iniciada com `this.scene.start()`. Isso permite um controle completo sobre o fluxo do jogo.
 
-1. **Carregamento do [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3)**  
-   O [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3) é uma das principais bibliotecas utilizadas para o desenvolvimento do jogo. Ele é carregado diretamente de um CDN (Content Delivery Network) no seguinte trecho:
-   ```HTML
-    <script type="text/javascript" src="https://github.com/phaserjs/phaser/releases/download/v3.80.1/phaser.min.js"></script>
-   ```
+3. **Comunicação em Tempo Real com Socket.io**  
+   O código configura a comunicação em tempo real com o servidor usando **Socket.io**, o que pode ser fundamental para jogos multiplayer ou interações entre servidores e clientes. Dependendo do ambiente (produção ou desenvolvimento), são configurados servidores **STUN** ou **TURN** para comunicação de mídia em tempo real (WebRTC).
 
-2. **Inclusão de Arquivo CSS**  
-   A folha de estilo (`style.css`) é linkada, o que permite personalizar a aparência do jogo. A configuração inicial é simples, definindo apenas a margem do corpo da página:
-   ```HTML
-   <link rel="stylesheet" type="text/css" href="./style.css">
-   ```
+4. **Controle de Áudio**  
+   A configuração de áudio é feita diretamente no `index.js`, onde um elemento de áudio da página HTML é selecionado para o controle de sons do jogo.
 
-3. **Inclusão de Scripts**  
-   O arquivo `socket.io.js` é carregado para possibilitar a comunicação em tempo real, caso o jogo tenha funcionalidades de multiplayer ou interações entre servidores e clientes.
-   ```HTML
-   <script type="text/javascript" src="./socket.io/socket.io.js"></script>
-   ```
-
-4. **Início do Jogo**  
-   O script principal que inicializa o jogo é o `index2.js`, que deve conter a lógica de inicialização do [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3) e as cenas do jogo:
-   ```HTML
-   <script type="module" src="./js/index2.js"></script>
-   ```
-
-5. **Comentários e Scripts adicionais**  
-   Existem comentários no código para scripts adicionais e cenas do jogo, como exemplo de uma cena de abertura e a configuração geral, que podem ser ativados posteriormente, caso necessário.
-
-Esse arquivo é o ponto central para o carregamento e execução do jogo, e serve como "interface" entre o código e o navegador.
+O arquivo também começa com um exemplo de inicialização do jogo para que o aluno se baseie melhor.
 
 ---
 
@@ -109,14 +101,6 @@ Esse estilo básico garante que a área do jogo ocupe toda a tela sem bordas adi
 O arquivo `config.js` contém as configurações iniciais do jogo, especificamente para o [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3). Aqui, são definidos parâmetros fundamentais como o tipo de renderização (no caso, `Phaser.AUTO`, que automaticamente escolhe o melhor renderizador disponível), a largura e altura da tela do jogo, além das configurações de física (como a gravidade e se o modo de depuração está ativado).
 
 - **Por que não precisam mexer**: Este arquivo contém configurações essenciais para o funcionamento do [Phaser](https://github.com/feira-de-jogos/extensao-ads/wiki/Phaser-3) e da física do jogo. Os alunos não precisam alterar essas configurações, a menos que queiram mudar o comportamento do jogo (por exemplo, a resolução ou a gravidade).
-
----
-
-#### **`index2.js`**
-
-O arquivo `index2.js` é onde o jogo é realmente inicializado. Ele importa a configuração definida em `config.js`, assim como as cenas que vão ser usadas no jogo. O código configura a lógica de conexão com o servidor (utilizando o `socket.io`) e também inicializa as cenas do jogo. Além disso, o arquivo cuida da criação e controle do jogo em si, incluindo o gerenciamento de áudio e o uso de servidores STUN para conexões em tempo real.
-
-- **Por que não precisam mexer**: Este arquivo contém a estrutura do jogo, incluindo as cenas e a inicialização do servidor de conexão. Os alunos não precisam mexer neste arquivo, a menos que estejam adicionando novas cenas ou funcionalidades específicas ao jogo.
 
 ---
 
@@ -144,6 +128,42 @@ Esse arquivo é uma configuração do ESLint, uma ferramenta que ajuda a garanti
 
 
 - **Por que não precisam mexer**: Este arquivo já está configurado para ajudar na qualidade do código sem gerar erros desnecessários. Os alunos não precisam mexer nele, a menos que queiram adicionar novas regras de estilo.
+
+## Rodando o projeto com Docker (usando Bun)
+
+Agora, se você deseja rodar o projeto dentro de um contêiner Docker, o **Bun** será utilizado para gerenciar as dependências e rodar o servidor. O Docker vai garantir que o ambiente seja configurado de maneira consistente, independentemente de onde o projeto seja executado. Isso é útil para evitar problemas de configuração local e garantir que todos os alunos usem a mesma versão do ambiente.
+
+#### O que o Docker fará:
+
+1. **Instalar o Bun**: O Docker irá utilizar a imagem do **Bun** (um gerenciador de pacotes rápido e eficiente) para instalar as dependências do projeto.
+2. **Instalar as dependências**: O Bun instalará automaticamente todas as dependências definidas no arquivo `package.json`.
+3. **Rodar o servidor**: O servidor será iniciado com o Bun dentro do contêiner Docker, permitindo que você rode o projeto de maneira isolada e configurada corretamente.
+
+#### Passos:
+
+1. **Construir a imagem Docker**
+
+   Primeiro, você precisa construir a imagem Docker utilizando o comando:
+
+   ```bash
+   docker build -t nome-da-imagem .
+   ```
+   Esse comando irá criar a imagem do Docker com base nas instruções do Dockerfile. O Dockerfile já está configurado para usar o Bun para instalar as dependências e iniciar o servidor.
+2. **Rodar o contêiner Docker**
+
+    Após a construção da imagem, você pode rodar o contêiner com o comando:
+
+   ```bash
+   docker run -p 3000:3000 nome-da-imagem
+   ```
+   Isso iniciará o servidor dentro do contêiner Docker e o mapeará para a porta 3000 na sua máquina local, permitindo que você acesse o projeto via http://localhost:3000.
+
+### O que muda no ambiente de desenvolvimento
+
+- **Localmente (usando Node.js e npm)**: Se você optar por rodar o projeto sem Docker, usará **Node.js** com **npm**. Nesse caso, o comando `npm install` é utilizado para instalar as dependências, e o servidor é iniciado com `npm start`.
+
+- **Com Docker (usando Bun)**: Quando você utiliza Docker, o **Bun** será o responsável por gerenciar as dependências e rodar o servidor. O processo será totalmente automatizado dentro do contêiner Docker, sem a necessidade de interagir com o gerenciador de pacotes localmente.
+
 
 
 Esses arquivos são essenciais para o funcionamento do projeto, mas os alunos não precisam se preocupar com eles durante o desenvolvimento do jogo.
